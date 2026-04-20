@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Interface A11</title>
+    <style>
+        body { background-color: #0f0f0f; font-family: 'Segoe UI', sans-serif; }
+
+        /* Container Principal do Menu */
+        .floating-menu {
+            width: 250px;
+            background: rgba(20, 20, 25, 0.95);
+            border: 1px solid #00ffcc;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0, 255, 204, 0.3);
+            position: fixed;
+            top: 50px;
+            left: 50px;
+            padding: 15px;
+            color: #fff;
+            cursor: move;
+        }
+
+        .header {
+            text-align: center;
+            border-bottom: 1px solid #333;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+
+        .header h2 {
+            margin: 0;
+            font-size: 1.2rem;
+            color: #00ffcc;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Estilo das Opções */
+        .option {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+            font-size: 0.9rem;
+        }
+
+        input[type="checkbox"] {
+            accent-color: #00ffcc;
+            cursor: pointer;
+        }
+
+        input[type="range"] {
+            width: 100%;
+            cursor: pointer;
+        }
+
+        .footer {
+            font-size: 0.7rem;
+            color: #666;
+            text-align: center;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="floating-menu">
+    <div class="header">
+        <h2>Produção A11</h2>
+    </div>
+
+    <div class="option">
+        <span>Otimização Alpha</span>
+        <input type="checkbox">
+    </div>
+
+    <div class="option">
+        <span>Estabilizador</span>
+        <input type="checkbox">
+    </div>
+
+    <div style="margin-top: 15px;">
+        <span style="font-size: 0.8rem;">Sensibilidade: 0-100</span>
+        <input type="range" min="0" max="100" value="50">
+    </div>
+
+    <div class="footer">
+        Status: Sistema Operacional
+    </div>
+</div>
+
+</body>
+</html>
